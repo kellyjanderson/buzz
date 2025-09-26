@@ -1,0 +1,1 @@
+an dvoid app_main() {}
